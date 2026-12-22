@@ -2,9 +2,9 @@
 
 A bilingual learning path for software engineering.
 
-[English documentation](https://amirghanavati.github.io/software-engineering/en/software-engineering/) · [مستندات فارسی](https://amirghanavati.github.io/software-engineering/fa/software-engineering/) · [Central website](https://amirghanavati.github.io/)
+[English documentation](https://amirghanavati.github.io/software-engineering/) · [مستندات فارسی](https://amirghanavati.github.io/software-engineering/fa/software-engineering/) · [Central website](https://amirghanavati.github.io/)
 
-Start with [English](docs/en/software-engineering/index.md) or [فارسی](docs/fa/software-engineering/index.md).
+Start with [English](docs/index.md) or [فارسی](docs/fa/software-engineering/index.md).
 
 See the [contribution guide](CONTRIBUTING.md) to add a topic.
 

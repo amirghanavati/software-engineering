@@ -24,6 +24,6 @@ title: برنامه‌نویسی Go
 - راهنمای تمرین و پیوند منابع معتبر
 - بررسی صحت محتوا پیش از تغییر وضعیت به `DONE`
 
-مطالب موجود: [دانشنامهٔ Go](https://amirghanavati.github.io/go-knowledge-base/fa/) و [تمرین‌های Go](https://amirghanavati.github.io/go-knowledge-base/fa/go-projects/).
+مطالب موجود: [دانشنامهٔ Go](https://amirghanavati.github.io/go-knowledge-base/fa/).
 
 [بازگشت به مسیر یادگیری](index.md)

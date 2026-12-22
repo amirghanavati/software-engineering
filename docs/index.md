@@ -1,3 +1,3 @@
 ---
-title: GitHub repository
+title: Software Engineering Knowledge Base
 ---

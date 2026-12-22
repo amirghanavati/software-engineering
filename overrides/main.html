@@ -1,4 +1,4 @@
-{% extends "repository-redirect.html" if page and not page.url else "base.html" %}
+{% extends "documentation-redirect.html" if page and not page.url else "base.html" %}
 
 {% set path = page.url | d("") %}
 {% set locale = path[:2] if path[:3] in ["en/", "fa/"] else "en" %}

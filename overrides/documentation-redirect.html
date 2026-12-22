@@ -1,0 +1,13 @@
+{% set target = config.site_url ~ config.extra.documentation_entry_page %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ config.site_name | e }}</title>
+  <link rel="canonical" href="{{ target | e }}">
+  <meta http-equiv="refresh" content="0; url={{ target | e }}">
+</head>
+<body>
+  <a href="{{ target | e }}">Open the documentation</a>
+</body>
+</html>

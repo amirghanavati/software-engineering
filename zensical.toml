@@ -1,0 +1,179 @@
+[project]
+site_url = "https://amirghanavati.github.io/software-engineering/"
+site_name = "Software Engineering Knowledge Base"
+site_author = "Amirreza Ghanavati"
+site_description = "A bilingual learning path for software engineering."
+use_directory_urls = true
+
+# copyright = "Copyright &copy; 2026 Your name"
+
+repo_url = "https://github.com/amirghanavati/software-engineering"
+# repo_name = "user/repo"
+# edit_uri = "edit/main/docs/"
+
+nav = [
+  "index.md",
+  { "Software Engineering" = [
+    { "English" = [
+      "en/software-engineering/index.md",
+      { "Foundations" = [
+        "en/software-engineering/git-github.md",
+        "en/software-engineering/golang.md",
+        "en/software-engineering/data-structures.md",
+      ] },
+      { "APIs and data" = [
+        "en/software-engineering/api-design.md",
+        "en/software-engineering/sql-relational-modeling.md",
+        "en/software-engineering/data-consistency.md",
+        "en/software-engineering/api-security.md",
+      ] },
+      { "Design and operations" = [
+        "en/software-engineering/software-architecture.md",
+        "en/software-engineering/concurrency-performance.md",
+        "en/software-engineering/devops.md",
+      ] },
+    ] },
+    { "فارسی" = [
+      "fa/software-engineering/index.md",
+      { "مبانی" = [
+        "fa/software-engineering/git-github.md",
+        "fa/software-engineering/golang.md",
+        "fa/software-engineering/data-structures.md",
+      ] },
+      { "API و داده" = [
+        "fa/software-engineering/api-design.md",
+        "fa/software-engineering/sql-relational-modeling.md",
+        "fa/software-engineering/data-consistency.md",
+        "fa/software-engineering/api-security.md",
+      ] },
+      { "طراحی و عملیات" = [
+        "fa/software-engineering/software-architecture.md",
+        "fa/software-engineering/concurrency-performance.md",
+        "fa/software-engineering/devops.md",
+      ] },
+    ] },
+  ] },
+]
+
+extra_css = ["stylesheets/knowledge-base.css?v=19"]
+# extra_javascript = ["javascripts/extra.js"]
+
+[project.extra.documentation_status_labels]
+todo = "TODO"
+in_progress = "IN PROGRESS"
+done = "DONE"
+
+[project.extra.documentation_status]
+"software-engineering" = "done"
+"software-engineering/git-github" = "in_progress"
+"software-engineering/golang" = "todo"
+"software-engineering/api-design" = "todo"
+"software-engineering/data-structures" = "todo"
+"software-engineering/sql-relational-modeling" = "todo"
+"software-engineering/data-consistency" = "todo"
+"software-engineering/software-architecture" = "todo"
+"software-engineering/api-security" = "todo"
+"software-engineering/concurrency-performance" = "todo"
+"software-engineering/devops" = "todo"
+
+[project.extra.learning_progress]
+
+[project.theme]
+# variant = "classic"
+custom_dir = "overrides"
+# favicon = "images/favicon.png"
+language = "en"
+font = false
+features = [
+  "announce.dismiss",
+  # "content.action.edit",
+  # "content.action.view",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.code.select",
+  "content.footnote.tooltips",
+  "content.tabs.link",
+  "content.tooltips",
+  # "header.autohide",
+  # "navigation.expand",
+  "navigation.indexes",
+  # "navigation.prune",
+  "navigation.sections",
+  # "navigation.tabs",
+  # "navigation.tabs.sticky",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  # "toc.follow",
+  # "toc.integrate",
+]
+
+# logo = "assets/logo.png"
+
+[project.theme.icon]
+logo = "lucide/terminal"
+
+# [project.theme.font]
+# text = "Inter"
+# code = "Jetbrains Mono"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+primary = "teal"
+accent = "teal"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "teal"
+accent = "teal"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "teal"
+accent = "teal"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+# [[project.extra.social]]
+# icon = "fontawesome/brands/github"
+# link = "https://github.com/user/repo"
+
+# [[project.extra.social]]
+# icon = "fontawesome/brands/mastodon"
+# link = "https://fosstodon.org/@user"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+toc.permalink = true
+pymdownx.arithmatex.generic = true
+pymdownx.betterem = {}
+pymdownx.caret = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.magiclink = {}
+pymdownx.mark = {}
+pymdownx.smartsymbols = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true
+pymdownx.tabbed.combine_header_slug = true
+pymdownx.tasklist.custom_checkbox = true
+pymdownx.tilde = {}

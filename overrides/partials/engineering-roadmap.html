@@ -31,7 +31,7 @@
       {% set topic = "software-engineering/" ~ slug %}
       {% set target = namespace(article=none) %}
       {% for group in section_nav.children if group.children %}
-        {% set match = group.children | selectattr("url", "equalto", locale ~ "/" ~ topic ~ "/") | first %}
+        {% set match = group.children | selectattr("url", "equalto", (locale ~ "/" ~ topic ~ "/") if is_persian else slug ~ "/") | first %}
         {% if match %}{% set target.article = match %}{% endif %}
       {% endfor %}
       {% set article = target.article %}

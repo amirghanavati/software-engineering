@@ -24,4 +24,4 @@ Model an order system with integrity constraints and write reporting queries.
 - Add an exercise walkthrough and reliable sources.
 - Review the content before changing its status to `DONE`.
 
-[Back to the learning path](../../index.md)
+[Back to the learning path](index.md)

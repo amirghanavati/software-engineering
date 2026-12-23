@@ -34,4 +34,4 @@ git log -1 --stat
 
 `git diff --staged` shows what will go into the commit. `git log -1 --stat` shows the latest commit and which files it changed. If the GitHub repository is already configured as `origin`, publish the branch with `git push -u origin docs/update-readme`, then open a Pull Request against the default branch on GitHub.
 
-[Back to the learning path](../../index.md)
+[Back to the learning path](index.md)

@@ -24,4 +24,4 @@ Design an inventory update and event publication flow that can recover from a pr
 - Add an exercise walkthrough and reliable sources.
 - Review the content before changing its status to `DONE`.
 
-[Back to the learning path](../../index.md)
+[Back to the learning path](index.md)

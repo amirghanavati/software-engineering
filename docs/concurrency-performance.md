@@ -24,4 +24,4 @@ Build a bounded worker pool and measure its throughput, allocations, and cancell
 - Add an exercise walkthrough and reliable sources.
 - Review the content before changing its status to `DONE`.
 
-[Back to the learning path](../../index.md)
+[Back to the learning path](index.md)

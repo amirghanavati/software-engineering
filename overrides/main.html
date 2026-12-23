@@ -1,16 +1,16 @@
-{% extends "documentation-redirect.html" if page and page.url == "en/software-engineering/" else "base.html" %}
+{% extends "base.html" %}
 
 {% set path = page.url | d("") %}
 {% set is_persian = path[:3] == "fa/" %}
 {% set locale = "fa" if is_persian else "en" %}
-{% set article_prefix = locale ~ "/software-engineering/" %}
+{% set article_prefix = "fa/software-engineering/" if is_persian else "" %}
 {% set section_home = "fa/software-engineering/" if is_persian else "" %}
 {% set section_home_url = (section_home | url) if is_persian else config.site_url %}
 {% set is_section_home = page and path == section_home %}
-{% set is_article = page and path[:article_prefix | length] == article_prefix and not is_section_home %}
-{% set topic_path = path[3:] if is_article else "software-engineering/" %}
-{% set english_url = (("en/" ~ topic_path) | url) if is_article else config.site_url %}
-{% set persian_url = ("fa/" ~ topic_path) | url %}
+{% set is_article = page and path and not is_section_home %}
+{% set topic_path = path if not is_persian else path[3:] %}
+{% set english_url = ((topic_path[21:] if is_persian else path) | url) if is_article else config.site_url %}
+{% set persian_url = ("fa/software-engineering/" ~ ((topic_path[21:] if is_persian else path) if is_article else "")) | url %}
 {% set section_title = "Software Engineering" %}
 {% set section_label = 'مهندسی نرم‌افزار' if is_persian else section_title %}
 {% set site_section = nav.items | selectattr("title", "equalto", section_title) | first %}
@@ -48,7 +48,7 @@
     </nav>
     <p class="kb-topic-status">
       {{ 'وضعیت مطلب' if is_persian else 'Writing status' }}
-      {{ kb.status(topic_path[:-1]) }}
+      {{ kb.status("software-engineering/" ~ (topic_path[:-1] if is_persian else path[:-1])) }}
     </p>
   {% endif %}
 

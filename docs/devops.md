@@ -24,4 +24,4 @@ Prepare a build-and-test pipeline, a deployment rollback procedure, and basic se
 - Add an exercise walkthrough and reliable sources.
 - Review the content before changing its status to `DONE`.
 
-[Back to the learning path](../../index.md)
+[Back to the learning path](index.md)

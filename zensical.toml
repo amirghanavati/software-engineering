@@ -4,7 +4,7 @@ site_name = "Software Engineering Knowledge Base"
 site_author = "Amirreza Ghanavati"
 site_description = "A bilingual learning path for software engineering."
 use_directory_urls = true
-not_in_nav = "en/software-engineering/index.md"
+not_in_nav = "index.md"
 
 # copyright = "Copyright &copy; 2026 Your name"
 
@@ -17,20 +17,20 @@ nav = [
     { "English" = [
       "index.md",
       { "Foundations" = [
-        "en/software-engineering/git-github.md",
-        "en/software-engineering/golang.md",
-        "en/software-engineering/data-structures.md",
+        "git-github.md",
+        "golang.md",
+        "data-structures.md",
       ] },
       { "APIs and data" = [
-        "en/software-engineering/api-design.md",
-        "en/software-engineering/sql-relational-modeling.md",
-        "en/software-engineering/data-consistency.md",
-        "en/software-engineering/api-security.md",
+        "api-design.md",
+        "sql-relational-modeling.md",
+        "data-consistency.md",
+        "api-security.md",
       ] },
       { "Design and operations" = [
-        "en/software-engineering/software-architecture.md",
-        "en/software-engineering/concurrency-performance.md",
-        "en/software-engineering/devops.md",
+        "software-architecture.md",
+        "concurrency-performance.md",
+        "devops.md",
       ] },
     ] },
     { "فارسی" = [

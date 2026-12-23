@@ -24,6 +24,6 @@ Build a small Go command-line application with modules, error handling, and unit
 - Add an exercise walkthrough and reliable sources.
 - Review the content before changing its status to `DONE`.
 
-Existing material: [Go Knowledge Base](https://amirghanavati.github.io/go-knowledge-base/en/).
+Existing material: [Go Knowledge Base](https://amirghanavati.github.io/go-knowledge-base/).
 
-[Back to the learning path](../../index.md)
+[Back to the learning path](index.md)

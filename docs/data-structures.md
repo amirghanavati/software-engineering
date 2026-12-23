@@ -24,4 +24,4 @@ Implement a lookup tool and compare two data structures for its workload.
 - Add an exercise walkthrough and reliable sources.
 - Review the content before changing its status to `DONE`.
 
-[Back to the learning path](../../index.md)
+[Back to the learning path](index.md)

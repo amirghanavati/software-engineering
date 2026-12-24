@@ -13,3 +13,12 @@ for name in lessons + ["index.md"]:
     old.mkdir(parents=True, exist_ok=True)
     target = escape(destination, quote=True)
     (old / "index.html").write_text(f'<!doctype html><meta charset="utf-8"><link rel="canonical" href="{target}"><meta http-equiv="refresh" content="0; url={target}"><a href="{target}">Open documentation</a><script>location.replace("{target}" + location.search + location.hash)</script>')
+
+# Preserve the former Persian paths.
+for name in lessons + ["index.md"]:
+    slug = name.removesuffix(".md") + "/"
+    destination = base + "fa/" + (slug if name != "index.md" else "")
+    old = site / "fa/software-engineering" / (slug if name != "index.md" else "")
+    old.mkdir(parents=True, exist_ok=True)
+    target = escape(destination, quote=True)
+    (old / "index.html").write_text(f'<!doctype html><meta charset="utf-8"><link rel="canonical" href="{target}"><meta http-equiv="refresh" content="0; url={target}"><a href="{target}">Open documentation</a><script>location.replace("{target}" + location.search + location.hash)</script>')
